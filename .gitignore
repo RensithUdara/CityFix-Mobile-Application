@@ -48,7 +48,5 @@ ui-debug.log*
 # Browser verification
 test-results/
 playwright-report/
-.env
 .env.example
-.env.local
-.env.production
+config.bat
