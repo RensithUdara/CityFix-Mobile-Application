@@ -49,4 +49,6 @@ ui-debug.log*
 test-results/
 playwright-report/
 .env.example
-config.bat
+.env
+.env.local
+.env.production
